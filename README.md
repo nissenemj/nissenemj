@@ -1,16 +1,16 @@
 ## Hi there 👋
 # About Me
 
-I’m Mette — functional neurosurgeon turned ICT engineering student at LAB, building practical healthtech where care, data, and engineering meet.
+I’m Mette — functional neurosurgeon turned ICT engineer, building practical healthtech where care, data, and engineering meet.
 
 ## What I’m Doing
-- Leading R4 digital health work in North Savo
+- working in a health ai company as a medical product specialist.
 - Prototyping neuromodulation/BCI data pipelines and UIs
 - Automating care pathways and analytics (R/SQL, Python)
 - Experimenting with “vibe coding” platforms on small projects (patient flow, puppy weight app, loan calculator)
 
 ## Interests
-Neuromodulation, BCI, clinical data, LLM/RAG tools, home automation (Tapo, Hue, MagicMirror), UniFi, teaching kids Python with games.
+Neuromodulation, BCI, clinical data, LLM/RAG tools, AI, IOT.
 
 ## Toolbox
 **Languages:** Python, R, SQL, JS/TS  
@@ -24,7 +24,7 @@ Neuromodulation, BCI, clinical data, LLM/RAG tools, home automation (Tapo, Hue, 
 - `magicmirror-healthboard` – health widgets for MagicMirror
 
 ## Contact
-LinkedIn: www.linkedin.com/in/mette-nissen-ai • Email: mette.nissen@student.lab.fi 
+LinkedIn: www.linkedin.com/in/mette-nissen-ai • Email: mette.nissen@standemhealth.ai
 
 > I build tech that turns healthcare from paperwork into outcomes.
 
